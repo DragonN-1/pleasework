@@ -1,0 +1,322 @@
+/* header */
+
+*{ margin:0px; padding:0px; }
+
+.header {
+   background: rgb(242, 149, 34);
+   width: 100%;
+   height: 150px;
+}
+
+.header h2 {
+    
+    color: aliceblue;
+    position: relative;
+    top: 20px;
+    padding-left: 826px;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.header h3 {
+    
+    color: aliceblue;
+    position: relative;
+    top: 32px;
+    padding-left: 876px;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+}
+
+.header h1 {
+
+    color: black;
+    padding-left: 813px;
+    position: relative;
+    top: 45px;
+    font-size: 32px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* navi */
+
+.n1 {
+
+    padding-right: 131px;
+    padding-top: -48px;
+    float: right;
+}
+.n1 ul li { display: inline;}
+
+.n1 ul li { 
+
+    padding-left: 147px;
+    position: relative;
+    top: 9px;
+    font-size: 18px;
+    font-family: consolas;
+}
+
+
+.n1 ul li a {
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+}
+
+/* navi end */
+
+/* ICONS */
+
+.icons h4 {
+
+    padding-left: 64px;
+    position: relative;
+    font-size: 22px;
+    top: 3px;
+}
+
+
+.icons h5 {
+
+    position: relative;
+    padding-left: 22px;
+    font-size: 21px;
+    top: 30px;
+    color:white;
+
+}
+
+/* ICONS END */
+
+/* Animations/transitions of Header */
+
+.n1 ul li a:hover {
+    font-size: 35px;
+    transition: 0.7s;
+}
+
+.header h2:hover {
+    color:black;
+    transition: 0.5s;
+    font-size: 30px;
+    padding-left: 823px;
+}
+
+.header h1:hover {
+    font-size: 40px;
+    transition: 0.5s;
+    
+}
+
+/* header anim/trans end */
+/* header end */
+
+
+/* Content 1 start */
+
+.content1 {
+
+   width: 100%;
+   height: 700px;
+   background:gray;
+}
+.content1 img {
+    overflow: hidden;
+    width: 100%;
+    height: 700px;
+    opacity: 0;
+}
+.content1 h1 {    /* FOUL */
+
+    padding-left: 822px;
+    position: relative;
+    font-size: 92px;
+    top: -200px;
+    color: rgb(255, 191, 0);
+    opacity: 0;
+}
+
+.content1 h2 {    /* TARNISHED */
+
+    padding-left: 100px;
+    position: relative;
+    font-size: 92px;
+    top: -390px;
+    color: rgb(255, 191, 0);
+    opacity: 0;
+}
+
+/* content 1 tranisitons/animations */
+
+.content1:hover img {
+    opacity: 1;
+    transition: 0.7s;
+}
+.content1:hover h1 {
+
+    position: relative;
+    top: -420px;    
+    opacity: 1;
+    transition: 1.5s;
+}
+.content1:hover h2 {
+    opacity: 1;
+    padding-left: 690px;
+    position: relative;
+    top: -390px;
+    transition: 2.7s;
+}
+
+
+/* content1 trans/anim end */
+/* content 1 end */
+
+/* content 2 */
+
+.content2 {
+    background-color: rgb(252, 180, 92);
+    width: 100%;
+    height: 600px;
+}
+
+.text1 h1 {
+
+    padding-left: 9px;
+    padding-top: 22px;
+    font-size: 23px;
+    font-family: Arial;
+    background-color: aqua;
+    width: 140px;
+    height: 50px;
+    border-radius: 23px;
+    position: relative;
+    top: 15px;
+}
+
+.a1 {
+    border: 2px solid black;
+    width: 872px;
+    height: 102px;
+}
+
+.a1 h2 {
+    padding-left: 27px;
+    padding-top: 47px;
+    font-size: 44px;
+}
+
+
+
+
+
+/* content2 anims/trans */
+
+.a1:hover h2 {
+    -webkit-transform:translate(750px);
+    transform:translate(750px);
+    transition: 2.5s;
+}
+
+
+
+/* content 2 anim/trans end */
+/* content 2 end */
+
+
+/* content 3 start */
+
+.content3 {
+
+    width: 100%;
+    height: 700px;
+    background: rgb(59, 51, 51);
+}
+
+/* form start */
+
+.form1 {
+    
+
+    width: 529px;
+    height: 370px;
+    background: rgb(203, 79, 79);
+    position: relative;
+    top: 172px;
+    margin-left: 652px;
+    border-radius: 20px;
+
+
+}
+
+.emailInput {
+
+    width: 269px;
+    padding: 8px;
+    height: 34px;
+    margin-top: 65px;
+    margin-left: 125px;
+    box-sizing: border-box;
+
+
+}
+
+.form1 h2 {
+
+    padding-left: 27px;
+    pointer-events: none;
+    position: relative;
+    top: 146px;
+    font-size: 26px;
+    font-family: consolas;
+
+}
+
+.passInput {
+
+    display: flex;
+    width: 275px;
+    padding: 8px;
+    height: 30px;
+    margin-top: 40px;
+    margin-left: 122px;
+    box-sizing: border-box;
+
+}
+
+.form1 h3 {
+
+
+    position: relative;
+    top: 191px;
+    margin-left: 11px;
+    display: flex;
+    font-size: 22px;
+    font-family: consolas;
+    pointer-events: none;
+}
+
+.form1 {
+    -webkit-box-shadow: -1px 0px 23px -5px rgba(0,0,0,0.81); 
+     box-shadow: -1px 0px 23px -5px rgba(0,0,0,0.81);
+}
+
+
+
+.form1 ul li a {
+     
+    text-decoration: none;
+    color: white;
+
+    position: relative;
+    top: 250px;
+    margin-left: 200px;
+    font-size: 20px;
+    font-family: consolas;
+
+}
+
+
+/* form end */
+
+/* content 3 end */
